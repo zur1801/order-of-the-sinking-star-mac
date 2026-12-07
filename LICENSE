@@ -1,0 +1,11 @@
+# PolyForm Noncommercial License 1.0.0
+
+<https://polyformproject.org/licenses/noncommercial/1.0.0>
+
+The patch files in `patches/` are modifications to DAISY
+(<https://github.com/nullmoth/daisy>), which is licensed under the
+PolyForm Noncommercial License 1.0.0. In accordance with upstream licensing,
+this repository is provided for noncommercial use only under the terms of
+the PolyForm Noncommercial License 1.0.0.
+
+Full license text: <https://polyformproject.org/licenses/noncommercial/1.0.0>

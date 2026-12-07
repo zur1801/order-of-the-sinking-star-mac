@@ -1,0 +1,10 @@
+.DS_Store
+*.log
+*.raw
+*.png
+*.metallib
+*.dxc
+*.rts
+*.req
+*.o
+*.app/
